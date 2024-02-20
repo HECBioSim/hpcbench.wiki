@@ -1,5 +1,5 @@
 ## AMBER
-* AMBER22 was used, compiled with `PrgEnv-gnu/8.3.3' and `cmake/3.21.3`, according to the AMBER22 manual. 
+* AMBER22 was used, compiled with `PrgEnv-gnu/8.3.3` and `cmake/3.21.3`, according to the AMBER22 manual. 
 
 ## GROMACS
 * GROMACS 2023.3 was used, compiled according to the official instructions.
